@@ -1,0 +1,3 @@
+# One game account per line:
+# UID:PASSWORD
+# Keep the real accounts.txt file private and never commit it.
